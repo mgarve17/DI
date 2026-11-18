@@ -1,0 +1,40 @@
+### YamlMime:ManagedReference
+items:
+- uid: CalculadoraDocumentacion
+  commentId: N:CalculadoraDocumentacion
+  id: CalculadoraDocumentacion
+  children:
+  - CalculadoraDocumentacion.App
+  - CalculadoraDocumentacion.CalculadoraEntradas
+  - CalculadoraDocumentacion.MainWindow
+  langs:
+  - csharp
+  - vb
+  name: CalculadoraDocumentacion
+  nameWithType: CalculadoraDocumentacion
+  fullName: CalculadoraDocumentacion
+  type: Namespace
+  assemblies:
+  - CalculadoraDocumentacion
+references:
+- uid: CalculadoraDocumentacion.App
+  commentId: T:CalculadoraDocumentacion.App
+  isExternal: true
+  href: CalculadoraDocumentacion.App.html
+  name: App
+  nameWithType: App
+  fullName: CalculadoraDocumentacion.App
+- uid: CalculadoraDocumentacion.CalculadoraEntradas
+  commentId: T:CalculadoraDocumentacion.CalculadoraEntradas
+  isExternal: true
+  href: CalculadoraDocumentacion.CalculadoraEntradas.html
+  name: CalculadoraEntradas
+  nameWithType: CalculadoraEntradas
+  fullName: CalculadoraDocumentacion.CalculadoraEntradas
+- uid: CalculadoraDocumentacion.MainWindow
+  commentId: T:CalculadoraDocumentacion.MainWindow
+  isExternal: true
+  href: CalculadoraDocumentacion.MainWindow.html
+  name: MainWindow
+  nameWithType: MainWindow
+  fullName: CalculadoraDocumentacion.MainWindow
