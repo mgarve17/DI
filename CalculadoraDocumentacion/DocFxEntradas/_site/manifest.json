@@ -1,0 +1,104 @@
+{
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "source_base_path": "C:/Users/di262/Downloads/CalculadoraDocumentacion/CalculadoraDocumentacion/CalculadoraDocumentacion/DocFxEntradas",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CalculadoraDocumentacion.App.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CalculadoraDocumentacion.App.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CalculadoraDocumentacion.App",
+      "Summary": "<p sourcefile=\"api/CalculadoraDocumentacion.App.yml\" sourcestartlinenumber=\"1\">Interaction logic for App.xaml</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CalculadoraDocumentacion.CalculadoraEntradas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CalculadoraDocumentacion.CalculadoraEntradas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CalculadoraDocumentacion.CalculadoraEntradas",
+      "Summary": "<p sourcefile=\"api/CalculadoraDocumentacion.CalculadoraEntradas.yml\" sourcestartlinenumber=\"1\">Calcula el importe de entradas a partir de un precio unitario\ny permite aplicar descuentos porcentuales.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CalculadoraDocumentacion.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CalculadoraDocumentacion.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CalculadoraDocumentacion.MainWindow",
+      "Summary": "<p sourcefile=\"api/CalculadoraDocumentacion.MainWindow.yml\" sourcestartlinenumber=\"1\">Interaction logic for MainWindow.xaml</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CalculadoraDocumentacion.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CalculadoraDocumentacion.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CalculadoraDocumentacion",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

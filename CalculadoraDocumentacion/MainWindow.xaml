@@ -1,0 +1,38 @@
+﻿<Window x:Class="CalculadoraDocumentacion.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CalculadoraDocumentacion"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Margin="20">
+
+        <TextBlock Text="Calculadora de entradas"
+                   FontSize="20"
+                   FontWeight="SemiBold"
+                   Margin="0,0,0,16"/>
+
+        <TextBlock Text="Cantidad de entradas"/>
+        <TextBox ToolTip="introduce un número entero de entradas mayor que 0" 
+                x:Name="txtCantidad"
+                 Text="2"
+                 Margin="0,4,0,12"/>
+
+        <TextBlock Text="Descuento (%)"/>
+        <TextBox ToolTip="Porcentaje de descuento entre 0 y 100. Usa 0 si no hay descuento"
+                x:Name="txtDescuento"
+                 Text="10"
+                 Margin="0,4,0,12"/>
+
+        <Button Content="Calcular total"
+                Height="32"
+                Click="BtnCalcular_Click"/>
+
+        <TextBlock x:Name="tbResultado"
+                   Margin="0,18,0,0"
+                   TextWrapping="Wrap"
+                   FontSize="14"/>
+
+    </StackPanel>
+</Window>

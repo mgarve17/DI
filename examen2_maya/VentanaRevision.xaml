@@ -1,0 +1,178 @@
+﻿<Window x:Class="examen2_maya.VentanaRevision"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:examen2_maya"
+        mc:Ignorable="d"
+        Title="VentanaRevision" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Grid.Row="0"
+                  Header="Datos de la solicitud"
+                  Margin="0,0,0,15">
+
+            <Grid Margin="10">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+
+                <Label Grid.Row="0"
+                       Grid.Column="0"
+                       Content="Solicitante:"/>
+
+                <TextBlock x:Name="txtSolicitante" 
+                    Grid.Row="0"
+                           Grid.Column="1"
+                           Text=""
+                           Margin="5"/>
+
+
+                <Label Grid.Row="1"
+                       Grid.Column="0"
+                       Content="Material:"/>
+
+                <TextBlock x:Name="txtMaterial"
+                    Grid.Row="1"
+                           Grid.Column="1"
+                           Text=""
+                           Margin="5"/>
+
+
+                <Label Grid.Row="2"
+                       Grid.Column="0"
+                       Content="Cantidad:"/>
+
+                <TextBlock x:Name="txtCantidad"
+                           Grid.Row="2"
+                           Grid.Column="1"
+                           Text=""
+                           Margin="5"/>
+
+
+                <Label Grid.Row="3"
+                       Grid.Column="0"
+                       Content="Urgente:"/>
+
+                <CheckBox x:Name="chkUrgente"
+                    Grid.Row="3"
+                          Grid.Column="1"
+                          IsChecked= "False"
+                          IsEnabled="False"
+                          Margin="5"/>
+
+
+                <Label Grid.Row="4"
+                       Grid.Column="0"
+                       Content="Estado actual:"/>
+
+                <TextBlock x:Name="txtEstado"
+                    Grid.Row="4"
+                           Grid.Column="1"
+                           Text=""
+                           Margin="5"/>
+
+            </Grid>
+
+        </GroupBox>
+
+        <!-- RESULTADO -->
+
+        <Grid Grid.Row="1"
+              Margin="0,0,0,15">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Label Grid.Column="0"
+                   Content="Resultado:"
+                   VerticalAlignment="Center"/>
+
+            <ComboBox x:Name="cbResultado"
+                      Grid.Column="1"
+                      Margin="5">
+
+                <ComboBoxItem Content="Aprobada"/>
+                <ComboBoxItem Content="Rechazada"/>
+                <ComboBoxItem Content="Requiere revisión"/>
+
+            </ComboBox>
+
+        </Grid>
+        <!-- OBSERVACIONES Y PRIORIDAD -->
+
+        <Grid Grid.Row="2">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+
+            <Label Grid.Row="0"
+                   Content="Observaciones:"/>
+
+            <TextBox x:Name="txtObservaciones"
+                     Grid.Row="1"
+                     Height="90"
+                     Margin="5" TextChanged="txtObservaciones_TextChanged"/>
+
+
+            <Label Grid.Row="2"
+                   Content="Prioridad inicial:"
+                   Margin="0,10,0,0"/>
+
+            <Slider x:Name="sldPrioridad"
+                    Grid.Row="3"
+                    Width="400"
+                    HorizontalAlignment="Left"
+                    Margin="5"
+                    TickFrequency="1"
+                    IsSnapToTickEnabled="True"
+                    TickPlacement="BottomRight"
+                    Minimum="1"
+                    Maximum="8"/>
+
+        </Grid>
+        <!-- BOTONES -->
+
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,20,0,0">
+
+            <Button x:Name="btnAceptar"
+                    Content="Aceptar"
+                    Width="100"
+                    Margin="5" Click="btnAceptar_Click"/>
+
+            <Button x:Name="btnCancelar"
+                    Content="Cancelar"
+                    Width="100"
+                    Margin="5" Click="btnCancelar_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
