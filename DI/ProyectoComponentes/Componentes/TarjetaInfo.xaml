@@ -1,0 +1,20 @@
+﻿<UserControl x:Class="ProyectoComponentes.Componentes.TarjetaInfo"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ProyectoComponentes.Componentes"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <Border Background="White" BorderBrush="#C1CDE7" 
+            BorderThickness="1" CornerRadius="6" Padding="12">
+
+        <StackPanel>
+            <TextBlock x:Name="txtTitulo" Text="Información general" FontSize="18" FontWeight="Bold"/>
+            <TextBlock x:Name="txtDescripcion" Text="Descripción por defecto." FontSize="12" TextWrapping="Wrap" Margin="0,10,0,10"/>
+            <Button x:Name="btnAccion" Content="Consultar" Background="#FDCC85" Padding="10" HorizontalAlignment="Left" MinWidth="120"
+                    Click="btnAccion_Click"/>
+        </StackPanel>
+    </Border>
+</UserControl>
